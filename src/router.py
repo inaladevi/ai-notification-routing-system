@@ -65,7 +65,8 @@ class Router:
                     config=types.GenerateContentConfig(
                         system_instruction=system_prompt,
                         temperature=0.1,
-                        response_mime_type="application/json",: response_schema=ROUTING_SCHEMA,
+                        response_mime_type="application/json", 
+                        response_schema=ROUTING_SCHEMA,
                         max_output_tokens=1024,
                     ),
                 )
