@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-from prompts import SYSTEM_PROMPT, build_user_prompt
+from prompts import ROUTING_SCHEMA, SYSTEM_PROMPT, build_user_prompt
 
 class Router:
     def __init__(self, model_name="gemini-3.1-flash-lite"):
@@ -65,7 +65,7 @@ class Router:
                     config=types.GenerateContentConfig(
                         system_instruction=system_prompt,
                         temperature=0.1,
-                        response_mime_type="application/json",
+                        response_mime_type="application/json",: response_schema=ROUTING_SCHEMA,
                         max_output_tokens=1024,
                     ),
                 )
